@@ -1,0 +1,65 @@
+#donelist {
+  padding: 20px 0;
+
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 15px;
+  }
+
+  h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+  }
+
+  p {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #666;
+  }
+
+  .donelist {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    &--item {
+      background: #f9f9f9;
+      border-radius: 8px;
+      padding: 15px 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+
+      h3 {
+        margin: 0 0 8px 0;
+        font-size: 1.3rem;
+        color: #222;
+      }
+
+      p {
+        margin: 0 0 12px 0;
+        font-size: 1rem;
+        color: #555;
+      }
+
+      button {
+        align-self: flex-start;
+        padding: 8px 16px;
+        background-color: #e74c3c;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: background-color 0.3s ease;
+
+        &:hover {
+          background-color: #c0392b;
+        }
+      }
+    }
+  }
+}
